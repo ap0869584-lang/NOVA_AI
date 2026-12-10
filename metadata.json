@@ -1,0 +1,6 @@
+{
+  "name": "PrepBench — AI Interview Chatbox",
+  "description": "Interactive AI mock interview chatbox that conducts realistic role-specific interviews and delivers real-time rubric feedback and hiring debriefs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
